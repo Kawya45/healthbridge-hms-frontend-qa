@@ -110,4 +110,5 @@ Testing was done in a local development environment with test accounts. Credenti
 
 **Kawya Jinasoma**, Computer Science student and aspiring QA Engineer
 GitHub: [@Kawya45](https://github.com/Kawya45) · 
+ 
 LinkedIn: www.linkedin.com/in/kawya-jinasoma-
